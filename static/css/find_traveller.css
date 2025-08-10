@@ -1,0 +1,171 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f3f6fa;
+    color: #333;
+}
+
+/* Header and Navigation (reuse if not imported) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #076593;
+    padding: 20px 40px;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+nav ul li.active a,
+nav ul li a:hover {
+    background-color: #0a81bc;
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+/* Main Heading Section */
+main {
+    padding: 60px;
+    text-align: center;
+}
+
+main h1 {
+    font-size: 36px;
+    color: #076593;
+    margin-bottom: 10px;
+}
+
+main p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Traveller Search Form */
+.pnr-form {
+    margin: 2rem auto;
+    width: 60%;
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.pnr-form h2 {
+    margin-bottom: 1rem;
+    color: #076593;
+}
+
+.pnr-form select {
+    padding: 10px;
+    width: 45%;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 0.5rem;
+}
+
+.pnr-form button {
+    padding: 10px 20px;
+    background-color: #076593;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.pnr-form button:hover {
+    background-color: #0a81bc;
+}
+
+/* Result Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background-color: #076593;
+    color: white;
+}
+
+table td {
+    background-color: #fff;
+}
+
+/* Action Button */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #076593;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #0a81bc;
+}
+
+.no-results {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    padding: 1rem 2rem;
+    background-color: #fff3f3;
+    border: 1px solid #f5c2c2;
+    border-radius: 8px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.success {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    padding: 1rem 2rem;
+    background-color: #6df3ae;
+    border: 1px solid #6df3ae;
+    border-radius: 8px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}

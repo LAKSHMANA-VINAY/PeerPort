@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Find Traveller - PeerPort</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/find_traveller.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo">PeerPort</div>
+        <nav>
+            <ul>
+                <li class="{% if request.path == '/welcome' %}active{% endif %}"><a href="{{ url_for('welcome') }}">Home</a></li>
+                <li class="{% if request.path == '/find_traveller' %}active{% endif %}"><a href="{{ url_for('find_traveller') }}">Find Traveller</a></li>
+                <li class="{% if request.path == '/find_customer' %}active{% endif %}"><a href="{{ url_for('find_customer') }}">Find Customer</a></li>
+                <li class="{% if request.path == '/my_deliveries' %}active{% endif %}"><a href="{{ url_for('my_deliveries') }}">My Deliveries</a></li>
+                <li class="{% if request.path == '/order_history' %}active{% endif %}"><a href="{{ url_for('order_history') }}">Order History</a></li>
+                <li class="{% if request.path == '/payments' %}active{% endif %}"><a href="{{ url_for('payments') }}">Payments</a></li>
+                <li><a href="{{ url_for('logout') }}">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Find a Trusted Traveller</h1>
+        <p>Select source and destination to find available travellers</p>
+    </main>
+
+    {% if request.args.get('msg') %}
+        <div class="success">
+            <p><b>{{ request.args.get('msg') }}</b></p>
+        </div>
+    {% endif %}
+
+    <section class="pnr-form">
+        <h2>Search Traveller by Route</h2>
+        <form method="POST">
+            <select name="source" required>
+                <option value="" disabled {% if not selected_source %}selected{% endif %}>From (Source Station)</option>
+                {% for station in stations %}
+                    <option value="{{ station['STATION CODE'] }}" {% if selected_source == station['STATION CODE'] %}selected{% endif %}>
+                        {{ station['STATION NAME'] }} ({{ station['STATION CODE'] }})
+                    </option>
+                {% endfor %}
+            </select>
+
+            <select name="destination" required>
+                <option value="" disabled {% if not selected_destination %}selected{% endif %}>To (Destination Station)</option>
+                {% for station in stations %}
+                    <option value="{{ station['STATION CODE'] }}" {% if selected_destination == station['STATION CODE'] %}selected{% endif %}>
+                        {{ station['STATION NAME'] }} ({{ station['STATION CODE'] }})
+                    </option>
+                {% endfor %}
+            </select>
+
+            <button type="submit">Search</button>
+        </form>
+    </section>
+
+    {% if travellers %}
+    <section class="pnr-form">
+        <h2>Matching Travellers</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Traveller</th>
+                    <th>Rating</th>
+                    <th>Deliveries Done</th>
+                    <th>Delivery Cost</th>
+                    <th>Send Request</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for t in travellers %}
+                <tr>
+                    <td>{{ t.user_name }}</td>
+                    <td>{{ t.avg_rating or 'N/A' }}</td>
+                    <td>{{ t.delivery_count }}</td>
+                    <td>₹{{ t.delivery_cost or '0.00' }}</td>
+                    <td><a href="{{ url_for('send_request', travel_id=t.id) }}" class="btn">Send Request</a></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% elif searched %}
+        <div class="no-results">
+            <p>🚉 Sorry! No travellers are currently available for this route.</p>
+            <p>Please try again later or adjust your source and destination stations.</p>
+        </div>
+    </section>
+    {% endif %}
+</body>
+</html>

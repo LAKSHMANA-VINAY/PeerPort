@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Deliveries – PeerPort</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/my_deliveries.css') }}">
+</head>
+<body>
+<header>
+    <div class="logo">PeerPort</div>
+    <nav>
+        <ul>
+            <li class="{% if request.path == '/welcome' %}active{% endif %}"><a href="{{ url_for('welcome') }}">Home</a></li>
+            <li class="{% if request.path == '/find_traveller' %}active{% endif %}"><a href="{{ url_for('find_traveller') }}">Find Traveller</a></li>
+            <li class="{% if request.path == '/find_customer' %}active{% endif %}"><a href="{{ url_for('find_customer') }}">Find Customer</a></li>
+            <li class="{% if request.path == '/my_deliveries' %}active{% endif %}"><a href="{{ url_for('my_deliveries') }}">My Deliveries</a></li>
+            <li class="{% if request.path == '/order_history' %}active{% endif %}"><a href="{{ url_for('order_history') }}">Order History</a></li>
+            <li class="{% if request.path == '/payments' %}active{% endif %}"><a href="{{ url_for('payments') }}">Payments</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>My Accepted/Active Deliveries</h1>
+    {% if deliveries %}
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Journey Date</th>
+                    <th>From → To</th>
+                    <th>Item</th>
+                    <th>Item Image</th>
+                    <th>Sender</th>
+                    <th>Sender Phone</th>
+                    <th>Receiver</th>
+                    <th>Receiver Phone</th>
+                    <th>Status</th>
+                    <th>Update</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for d in deliveries %}
+                <tr>
+                    <form method="POST" action="{{ url_for('update_delivery_status') }}">
+                        <td>{{ d.user_date_travel }}</td>
+                        <td>{{ d.user_from }} → {{ d.user_to }}</td>
+                        <td>{{ d.item_name }}</td>
+                        <td>
+                            {% if d.item_image %}
+                            <img src="{{ d.item_image }}" alt="Item" class="item-image" />
+                            {% else %}-{% endif %}
+                        </td>
+                        <td>{{ d.sender_name }}</td>
+                        <td>{{ d.sender_phone }}</td>
+                        <td>{{ d.receiver_name or '-' }}</td>
+                        <td>{{ d.receiver_phone or '-' }}</td>
+                        <td>
+                            <input type="hidden" name="delivery_id" value="{{ d.delivery_id }}">
+                            <select name="new_status">
+                                <option value="ACCEPTED" {% if d.status == 'ACCEPTED' %}selected{% endif %}>Accepted</option>
+                                <option value="IN_TRANSIT" {% if d.status == 'IN_TRANSIT' %}selected{% endif %}>In Transit</option>
+                                <option value="DELIVERED" {% if d.status == 'DELIVERED' %}selected{% endif %}>Delivered</option>
+                            </select>
+                        </td>
+                        <td><button type="submit" class="accept-btn">Update</button></td>
+                    </form>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <p class="info">You currently have no active or completed deliveries.</p>
+    {% endif %}
+</main>
+</body>
+</html>

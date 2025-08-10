@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Send Delivery Request - PeerPort</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/send_request.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo">PeerPort</div>
+        <nav>
+            <ul>
+                <li class="{% if request.path == '/welcome' %}active{% endif %}"><a href="{{ url_for('welcome') }}">Home</a></li>
+                <li class="{% if request.path == '/find_traveller' %}active{% endif %}"><a href="{{ url_for('find_traveller') }}">Find Traveller</a></li>
+                <li class="{% if request.path == '/find_customer' %}active{% endif %}"><a href="{{ url_for('find_customer') }}">Find Customer</a></li>
+                <li class="{% if request.path == '/my_deliveries' %}active{% endif %}"><a href="{{ url_for('my_deliveries') }}">My Deliveries</a></li>
+                <li class="{% if request.path == '/order_history' %}active{% endif %}"><a href="{{ url_for('order_history') }}">Order History</a></li>
+                <li class="{% if request.path == '/payments' %}active{% endif %}"><a href="{{ url_for('payments') }}">Payments</a></li>
+                <li><a href="{{ url_for('logout') }}">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <h1>Send Delivery Request</h1>
+        <div class="traveller-info">
+            <p><strong>Traveller:</strong> {{ travel.user_name }}</p>
+            <p><strong>Phone:</strong> {{ travel.user_phone }}</p>
+            <p><strong>Delivery Cost:</strong> ₹{{ total_cost }}</p>
+        </div>
+
+        <section class="form-section">
+            <h2>Delivery Details</h2>
+            <form method="POST">
+                <input type="hidden" name="travel_id" value="{{ travel.travel_id }}">
+
+                <label for="client_email">Client Email (Receiver):</label>
+                <input type="email" id="client_email" name="client_email" required>
+
+                <label for="item_name">Item Name:</label>
+                <input type="text" id="item_name" name="item_name" required>
+
+                <label for="item_image">Item Image URL (optional):</label>
+                <input type="url" id="item_image" name="item_image">
+
+                <button type="submit">Send Request</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

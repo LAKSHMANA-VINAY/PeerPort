@@ -1,0 +1,2870 @@
+[
+    {
+        "STATION CODE": "CSTM",
+        "STATION NAME": "CHHATRAPATI SHIVAJI TERMINUS"
+    },
+    {
+        "STATION CODE": "KYN",
+        "STATION NAME": "KALYAN"
+    },
+    {
+        "STATION CODE": "PNVL",
+        "STATION NAME": "PANVEL"
+    },
+    {
+        "STATION CODE": "NK",
+        "STATION NAME": "NASIK ROAD"
+    },
+    {
+        "STATION CODE": "SUR",
+        "STATION NAME": "SOLAPUR"
+    },
+    {
+        "STATION CODE": "MMR",
+        "STATION NAME": "MANMAD"
+    },
+    {
+        "STATION CODE": "GR",
+        "STATION NAME": "GULBARGA"
+    },
+    {
+        "STATION CODE": "AK",
+        "STATION NAME": "AKOLA"
+    },
+    {
+        "STATION CODE": "JL",
+        "STATION NAME": "JALGAON"
+    },
+    {
+        "STATION CODE": "MRJ",
+        "STATION NAME": "MIRAJ"
+    },
+    {
+        "STATION CODE": "SNSI",
+        "STATION NAME": "SAINAGAR SIRDIH"
+    },
+    {
+        "STATION CODE": "KOP",
+        "STATION NAME": "KOLHAPUR"
+    },
+    {
+        "STATION CODE": "BD",
+        "STATION NAME": "BADNERA"
+    },
+    {
+        "STATION CODE": "KNW",
+        "STATION NAME": "KHANDAWA"
+    },
+    {
+        "STATION CODE": "KPG",
+        "STATION NAME": "KOPARGAON"
+    },
+    {
+        "STATION CODE": "DD",
+        "STATION NAME": "DAUD"
+    },
+    {
+        "STATION CODE": "ANG",
+        "STATION NAME": "AHMAD NAGAR"
+    },
+    {
+        "STATION CODE": "WR",
+        "STATION NAME": "WARDHA"
+    },
+    {
+        "STATION CODE": "SEG",
+        "STATION NAME": "SHEGAON"
+    },
+    {
+        "STATION CODE": "AMI",
+        "STATION NAME": "AMRAWATI"
+    },
+    {
+        "STATION CODE": "BPQ",
+        "STATION NAME": "BALHARSHAH"
+    },
+    {
+        "STATION CODE": "LNL",
+        "STATION NAME": "LONAVALA"
+    },
+    {
+        "STATION CODE": "CD",
+        "STATION NAME": "CHANDRAPUR"
+    },
+    {
+        "STATION CODE": "LUR",
+        "STATION NAME": "LATUR"
+    },
+    {
+        "STATION CODE": "BZU",
+        "STATION NAME": "BETUL"
+    },
+    {
+        "STATION CODE": "BAU",
+        "STATION NAME": "BURHANPUR"
+    },
+    {
+        "STATION CODE": "KWV",
+        "STATION NAME": "KURDUWADI"
+    },
+    {
+        "STATION CODE": "CSN",
+        "STATION NAME": "CHALISGAON"
+    },
+    {
+        "STATION CODE": "MKU",
+        "STATION NAME": "MALKAPUR"
+    },
+    {
+        "STATION CODE": "SEGM",
+        "STATION NAME": "SEWAGRAM"
+    },
+    {
+        "STATION CODE": "BIRD",
+        "STATION NAME": "BHIWANDI ROAD"
+    },
+    {
+        "STATION CODE": "WADI",
+        "STATION NAME": "WADI"
+    },
+    {
+        "STATION CODE": "DI",
+        "STATION NAME": "DOMBIVALI"
+    },
+    {
+        "STATION CODE": "BUD",
+        "STATION NAME": "BADALAPUR"
+    },
+    {
+        "STATION CODE": "GC",
+        "STATION NAME": "GHATKOPAR"
+    },
+    {
+        "STATION CODE": "CLA",
+        "STATION NAME": "KURLA"
+    },
+    {
+        "STATION CODE": "ABH",
+        "STATION NAME": "AMBARNATH"
+    },
+    {
+        "STATION CODE": "MNKD",
+        "STATION NAME": "MANKHURD"
+    },
+    {
+        "STATION CODE": "MLND",
+        "STATION NAME": "MULUND"
+    },
+    {
+        "STATION CODE": "MBQ",
+        "STATION NAME": "MUMBRA"
+    },
+    {
+        "STATION CODE": "BEPR",
+        "STATION NAME": "BELAPUR"
+    },
+    {
+        "STATION CODE": "TLA",
+        "STATION NAME": "TITWALA"
+    },
+    {
+        "STATION CODE": "BND",
+        "STATION NAME": "BHANDUP"
+    },
+    {
+        "STATION CODE": "NEU",
+        "STATION NAME": "NERUL"
+    },
+    {
+        "STATION CODE": "VSH",
+        "STATION NAME": "VASHI"
+    },
+    {
+        "STATION CODE": "KHAG",
+        "STATION NAME": "KHARGHAR"
+    },
+    {
+        "STATION CODE": "GV",
+        "STATION NAME": "GOVANDI"
+    },
+    {
+        "STATION CODE": "ULNR",
+        "STATION NAME": "ULHASNAGAR"
+    },
+    {
+        "STATION CODE": "VK",
+        "STATION NAME": "VIKHROLI"
+    },
+    {
+        "STATION CODE": "KLVA",
+        "STATION NAME": "KALWA"
+    },
+    {
+        "STATION CODE": "BY",
+        "STATION NAME": "BYCULLA"
+    },
+    {
+        "STATION CODE": "SIN",
+        "STATION NAME": "SION"
+    },
+    {
+        "STATION CODE": "AIRL",
+        "STATION NAME": "AEROLI"
+    },
+    {
+        "STATION CODE": "KJT",
+        "STATION NAME": "KARJAT"
+    },
+    {
+        "STATION CODE": "CMBR",
+        "STATION NAME": "CHEMBUR"
+    },
+    {
+        "STATION CODE": "GTBN",
+        "STATION NAME": "GURU TEG BAHADUR NAGAR"
+    },
+    {
+        "STATION CODE": "GNSL",
+        "STATION NAME": "GHANSOLI"
+    },
+    {
+        "STATION CODE": "MANR",
+        "STATION NAME": "MANSORAVAR"
+    },
+    {
+        "STATION CODE": "SNCR",
+        "STATION NAME": "SANPADA"
+    },
+    {
+        "STATION CODE": "SDAH",
+        "STATION NAME": "SEALDAH"
+    },
+    {
+        "STATION CODE": "KOAA",
+        "STATION NAME": "KOLKATTA TERMINAL"
+    },
+    {
+        "STATION CODE": "BGP",
+        "STATION NAME": "BHAGALPUR"
+    },
+    {
+        "STATION CODE": "ASN",
+        "STATION NAME": "ASANSOL"
+    },
+    {
+        "STATION CODE": "BWN",
+        "STATION NAME": "BARDDHMAN"
+    },
+    {
+        "STATION CODE": "NH",
+        "STATION NAME": "NAIHATI"
+    },
+    {
+        "STATION CODE": "MLDT",
+        "STATION NAME": "MALDA TOWN"
+    },
+    {
+        "STATION CODE": "JSME",
+        "STATION NAME": "JASIDIH"
+    },
+    {
+        "STATION CODE": "DGR",
+        "STATION NAME": "DURGAPUR"
+    },
+    {
+        "STATION CODE": "JMP",
+        "STATION NAME": "JAMALPUR"
+    },
+    {
+        "STATION CODE": "RPH",
+        "STATION NAME": "RAMPURHAT"
+    },
+    {
+        "STATION CODE": "BDC",
+        "STATION NAME": "BANDEL JN."
+    },
+    {
+        "STATION CODE": "NFK",
+        "STATION NAME": "NEW FARAKKA"
+    },
+    {
+        "STATION CODE": "MDP",
+        "STATION NAME": "MADHUPUR"
+    },
+    {
+        "STATION CODE": "BHP",
+        "STATION NAME": "BOLPUR"
+    },
+    {
+        "STATION CODE": "BPC",
+        "STATION NAME": "BERHAMPUR COURT"
+    },
+    {
+        "STATION CODE": "SGG",
+        "STATION NAME": "SULTANGANJ"
+    },
+    {
+        "STATION CODE": "RNG",
+        "STATION NAME": "RANIGANJ"
+    },
+    {
+        "STATION CODE": "UDL",
+        "STATION NAME": "ANDAL"
+    },
+    {
+        "STATION CODE": "KNJ",
+        "STATION NAME": "KRISHNANAGAR CITY"
+    },
+    {
+        "STATION CODE": "BP",
+        "STATION NAME": "BARACKPUR"
+    },
+    {
+        "STATION CODE": "SPR",
+        "STATION NAME": "SRIRAMPUR"
+    },
+    {
+        "STATION CODE": "DDJ",
+        "STATION NAME": "DUM DUM JN."
+    },
+    {
+        "STATION CODE": "SEP",
+        "STATION NAME": "SODEPUR"
+    },
+    {
+        "STATION CODE": "BRP",
+        "STATION NAME": "BARUIPUR JN."
+    },
+    {
+        "STATION CODE": "SRP",
+        "STATION NAME": "SRIRAMPUR"
+    },
+    {
+        "STATION CODE": "RIS",
+        "STATION NAME": "RISHRA"
+    },
+    {
+        "STATION CODE": "KOG",
+        "STATION NAME": "KONNAGAR"
+    },
+    {
+        "STATION CODE": "BT",
+        "STATION NAME": "BARASAT JN."
+    },
+    {
+        "STATION CODE": "BLH",
+        "STATION NAME": "BELGHORIA"
+    },
+    {
+        "STATION CODE": "SBGR",
+        "STATION NAME": "SUBHASGRAM"
+    },
+    {
+        "STATION CODE": "SNR",
+        "STATION NAME": "SHYAMNGAR"
+    },
+    {
+        "STATION CODE": "BNXR",
+        "STATION NAME": "BIDHANNAGAR"
+    },
+    {
+        "STATION CODE": "HB",
+        "STATION NAME": "HABRA"
+    },
+    {
+        "STATION CODE": "MMG",
+        "STATION NAME": "MADHYAMGRAM"
+    },
+    {
+        "STATION CODE": "SHE",
+        "STATION NAME": "SHEORAPHULI"
+    },
+    {
+        "STATION CODE": "RHA",
+        "STATION NAME": "RANAGHAT JN."
+    },
+    {
+        "STATION CODE": "KDH",
+        "STATION NAME": "KHARDAH"
+    },
+    {
+        "STATION CODE": "CDH",
+        "STATION NAME": "CHAKDAH"
+    },
+    {
+        "STATION CODE": "PNBE",
+        "STATION NAME": "PATNA"
+    },
+    {
+        "STATION CODE": "MFP",
+        "STATION NAME": "MUZZAFARPUR"
+    },
+    {
+        "STATION CODE": "MGS",
+        "STATION NAME": "MUGHALSARAI"
+    },
+    {
+        "STATION CODE": "GAYA",
+        "STATION NAME": "GAYA"
+    },
+    {
+        "STATION CODE": "DHN",
+        "STATION NAME": "DHANBAD"
+    },
+    {
+        "STATION CODE": "DBG",
+        "STATION NAME": "DARBHANGA"
+    },
+    {
+        "STATION CODE": "RJPB",
+        "STATION NAME": "RAJENDRA NAGAR TERMINAL"
+    },
+    {
+        "STATION CODE": "PPTA",
+        "STATION NAME": "PATLIPUTRA"
+    },
+    {
+        "STATION CODE": "SPJ",
+        "STATION NAME": "SAMASTIPUR"
+    },
+    {
+        "STATION CODE": "SHC",
+        "STATION NAME": "SAHARSA"
+    },
+    {
+        "STATION CODE": "ARA",
+        "STATION NAME": "ARA"
+    },
+    {
+        "STATION CODE": "BXR",
+        "STATION NAME": "BUXAR"
+    },
+    {
+        "STATION CODE": "DNR",
+        "STATION NAME": "DANAPUR"
+    },
+    {
+        "STATION CODE": "BJU",
+        "STATION NAME": "BARAUNI JN."
+    },
+    {
+        "STATION CODE": "HJP",
+        "STATION NAME": "HAJIPUR"
+    },
+    {
+        "STATION CODE": "KQR",
+        "STATION NAME": "KODERMA"
+    },
+    {
+        "STATION CODE": "BMKI",
+        "STATION NAME": "BANMANKHI"
+    },
+    {
+        "STATION CODE": "DOS",
+        "STATION NAME": "DEHRI ON SONE"
+    },
+    {
+        "STATION CODE": "KIUL",
+        "STATION NAME": "KIUL"
+    },
+    {
+        "STATION CODE": "KGG",
+        "STATION NAME": "KHAGARIA"
+    },
+    {
+        "STATION CODE": "RXL",
+        "STATION NAME": "RAXAUL"
+    },
+    {
+        "STATION CODE": "SSM",
+        "STATION NAME": "SASARAM"
+    },
+    {
+        "STATION CODE": "BTH",
+        "STATION NAME": "BETTIAH"
+    },
+    {
+        "STATION CODE": "JYG",
+        "STATION NAME": "JAINAGAR"
+    },
+    {
+        "STATION CODE": "PNME",
+        "STATION NAME": "PARASNATH"
+    },
+    {
+        "STATION CODE": "MBI",
+        "STATION NAME": "MADHUBANI"
+    },
+    {
+        "STATION CODE": "DTO",
+        "STATION NAME": "DALTENGUNJ"
+    },
+    {
+        "STATION CODE": "BKP",
+        "STATION NAME": "BAKHTIYARPUR"
+    },
+    {
+        "STATION CODE": "AUBR",
+        "STATION NAME": "ANUGRAH NARAYAN ROAD"
+    },
+    {
+        "STATION CODE": "SGL",
+        "STATION NAME": "SUGAULI"
+    },
+    {
+        "STATION CODE": "NKE",
+        "STATION NAME": "NARKATIAGANJ"
+    },
+    {
+        "STATION CODE": "BGS",
+        "STATION NAME": "BEGUSARAI"
+    },
+    {
+        "STATION CODE": "SKI",
+        "STATION NAME": "SAKARI JN"
+    },
+    {
+        "STATION CODE": "PNC",
+        "STATION NAME": "PATNA SAHIB"
+    },
+    {
+        "STATION CODE": "SMI",
+        "STATION NAME": "SITAMADHI"
+    },
+    {
+        "STATION CODE": "JMU",
+        "STATION NAME": "JAMUI"
+    },
+    {
+        "STATION CODE": "MKA",
+        "STATION NAME": "MOKAMA"
+    },
+    {
+        "STATION CODE": "JAJ",
+        "STATION NAME": "JHANJA"
+    },
+    {
+        "STATION CODE": "SGRL",
+        "STATION NAME": "SINGRAULI"
+    },
+    {
+        "STATION CODE": "BBU",
+        "STATION NAME": "BHABHUA ROAD"
+    },
+    {
+        "STATION CODE": "GHD",
+        "STATION NAME": "GARHWA ROAD"
+    },
+    {
+        "STATION CODE": "MNE",
+        "STATION NAME": "MANSI JN."
+    },
+    {
+        "STATION CODE": "DLN",
+        "STATION NAME": "DILDARNAGAR"
+    },
+    {
+        "STATION CODE": "BUG",
+        "STATION NAME": "BAGHA"
+    },
+    {
+        "STATION CODE": "NNA",
+        "STATION NAME": "NAUGACHIA"
+    },
+    {
+        "STATION CODE": "SEE",
+        "STATION NAME": "SONEPUR"
+    },
+    {
+        "STATION CODE": "BRKA",
+        "STATION NAME": "BARKAKANA"
+    },
+    {
+        "STATION CODE": "JHD",
+        "STATION NAME": "JAHANABAD"
+    },
+    {
+        "STATION CODE": "TEA",
+        "STATION NAME": "TAREGANA"
+    },
+    {
+        "STATION CODE": "FUT",
+        "STATION NAME": "FATUHA"
+    },
+    {
+        "STATION CODE": "BTA",
+        "STATION NAME": "BIHTA"
+    },
+    {
+        "STATION CODE": "BARH",
+        "STATION NAME": "BARH"
+    },
+    {
+        "STATION CODE": "PURI",
+        "STATION NAME": "PURI"
+    },
+    {
+        "STATION CODE": "BAM",
+        "STATION NAME": "BRAHMAPUR"
+    },
+    {
+        "STATION CODE": "CTC",
+        "STATION NAME": "CUTTACK"
+    },
+    {
+        "STATION CODE": "VZM",
+        "STATION NAME": "VIIZANAGARAM"
+    },
+    {
+        "STATION CODE": "SBP",
+        "STATION NAME": "SAMBALPUR"
+    },
+    {
+        "STATION CODE": "KUR",
+        "STATION NAME": "KHURDA ROAD"
+    },
+    {
+        "STATION CODE": "CHE",
+        "STATION NAME": "SRIKAKULAM"
+    },
+    {
+        "STATION CODE": "BHC",
+        "STATION NAME": "BHADRAK"
+    },
+    {
+        "STATION CODE": "PSA",
+        "STATION NAME": "PALASA"
+    },
+    {
+        "STATION CODE": "RGDA",
+        "STATION NAME": "RAYAGADA"
+    },
+    {
+        "STATION CODE": "JJKR",
+        "STATION NAME": "JAJPUR-KEONJHAR ROAD"
+    },
+    {
+        "STATION CODE": "DVD",
+        "STATION NAME": "DUVVADA"
+    },
+    {
+        "STATION CODE": "BLGR",
+        "STATION NAME": "BOLANGIR"
+    },
+    {
+        "STATION CODE": "TIG",
+        "STATION NAME": "TITLAGRAH"
+    },
+    {
+        "STATION CODE": "BALU",
+        "STATION NAME": "BALUGAON"
+    },
+    {
+        "STATION CODE": "KSNG",
+        "STATION NAME": "KESINGA"
+    },
+    {
+        "STATION CODE": "DLI",
+        "STATION NAME": "DELHI"
+    },
+    {
+        "STATION CODE": "JAT",
+        "STATION NAME": "JAMMU TAVI"
+    },
+    {
+        "STATION CODE": "BSB",
+        "STATION NAME": "VARANASI"
+    },
+    {
+        "STATION CODE": "LKO",
+        "STATION NAME": "LUCKNOW"
+    },
+    {
+        "STATION CODE": "LDH",
+        "STATION NAME": "LUDHIANA JN"
+    },
+    {
+        "STATION CODE": "HW",
+        "STATION NAME": "HARIDWAR"
+    },
+    {
+        "STATION CODE": "UMB",
+        "STATION NAME": "AMBALA CANTT."
+    },
+    {
+        "STATION CODE": "SNP",
+        "STATION NAME": "SONIPAT"
+    },
+    {
+        "STATION CODE": "BE",
+        "STATION NAME": "BAREILLY"
+    },
+    {
+        "STATION CODE": "DDN",
+        "STATION NAME": "DEHRADUN"
+    },
+    {
+        "STATION CODE": "SVDK",
+        "STATION NAME": "SHRI MATA  VAISNO DEVI KATRA"
+    },
+    {
+        "STATION CODE": "MB",
+        "STATION NAME": "MORADABAD"
+    },
+    {
+        "STATION CODE": "SRE",
+        "STATION NAME": "HAHARANPUR"
+    },
+    {
+        "STATION CODE": "FD",
+        "STATION NAME": "FAIZABAD"
+    },
+    {
+        "STATION CODE": "BTI",
+        "STATION NAME": "BATHINDA"
+    },
+    {
+        "STATION CODE": "PTKC",
+        "STATION NAME": "PATHANKOT JN"
+    },
+    {
+        "STATION CODE": "MTC",
+        "STATION NAME": "MEERUT CITY"
+    },
+    {
+        "STATION CODE": "SLN",
+        "STATION NAME": "SULTANPUR"
+    },
+    {
+        "STATION CODE": "JRC",
+        "STATION NAME": "JALANDHAR CITY"
+    },
+    {
+        "STATION CODE": "SPN",
+        "STATION NAME": "SHAHJAHANPUR"
+    },
+    {
+        "STATION CODE": "KLK",
+        "STATION NAME": "KALKA"
+    },
+    {
+        "STATION CODE": "PBH",
+        "STATION NAME": "PRATAPGRAH"
+    },
+    {
+        "STATION CODE": "SHG",
+        "STATION NAME": "SHAHGUNJ"
+    },
+    {
+        "STATION CODE": "FZR",
+        "STATION NAME": "FIROZPUR CANTT"
+    },
+    {
+        "STATION CODE": "JNU",
+        "STATION NAME": "JAUNPUR"
+    },
+    {
+        "STATION CODE": "ABP",
+        "STATION NAME": "AKBARPUR"
+    },
+    {
+        "STATION CODE": "RBL",
+        "STATION NAME": "RAEBARELI"
+    },
+    {
+        "STATION CODE": "RK",
+        "STATION NAME": "ROORKEE"
+    },
+    {
+        "STATION CODE": "ROK",
+        "STATION NAME": "ROHTAK"
+    },
+    {
+        "STATION CODE": "HRI",
+        "STATION NAME": "RAICHU"
+    },
+    {
+        "STATION CODE": "MOZ",
+        "STATION NAME": "MUZAFFAR NAGAR"
+    },
+    {
+        "STATION CODE": "PGW",
+        "STATION NAME": "PHAGWARA JN."
+    },
+    {
+        "STATION CODE": "PWL",
+        "STATION NAME": "PALWAL"
+    },
+    {
+        "STATION CODE": "RMU",
+        "STATION NAME": "RAMPUR"
+    },
+    {
+        "STATION CODE": "UHP",
+        "STATION NAME": "UDHAMPUR"
+    },
+    {
+        "STATION CODE": "BOY",
+        "STATION NAME": "BHADOHI"
+    },
+    {
+        "STATION CODE": "RPJ",
+        "STATION NAME": "RAJ PURA"
+    },
+    {
+        "STATION CODE": "JNH",
+        "STATION NAME": "JANGHAI"
+    },
+    {
+        "STATION CODE": "PRG",
+        "STATION NAME": "PARYAG"
+    },
+    {
+        "STATION CODE": "PTK",
+        "STATION NAME": "PATHAN KOT JN"
+    },
+    {
+        "STATION CODE": "HPU",
+        "STATION NAME": "HAPUR"
+    },
+    {
+        "STATION CODE": "ON",
+        "STATION NAME": "UNNAO"
+    },
+    {
+        "STATION CODE": "SIR",
+        "STATION NAME": "SIRHIND"
+    },
+    {
+        "STATION CODE": "KKDE",
+        "STATION NAME": "KURUKSHETRA"
+    },
+    {
+        "STATION CODE": "BBK",
+        "STATION NAME": "BARABANKI"
+    },
+    {
+        "STATION CODE": "JOP",
+        "STATION NAME": "JAUNPUR CITY"
+    },
+    {
+        "STATION CODE": "PTA",
+        "STATION NAME": "PATIALA"
+    },
+    {
+        "STATION CODE": "BVH",
+        "STATION NAME": "BALLABHGRAH"
+    },
+    {
+        "STATION CODE": "AY",
+        "STATION NAME": "AYODHYA"
+    },
+    {
+        "STATION CODE": "AME",
+        "STATION NAME": "AMETHI"
+    },
+    {
+        "STATION CODE": "CH",
+        "STATION NAME": "CHANDAUSI"
+    },
+    {
+        "STATION CODE": "NBD",
+        "STATION NAME": "NAJIBABAD"
+    },
+    {
+        "STATION CODE": "ABS",
+        "STATION NAME": "ABHOHAR JN"
+    },
+    {
+        "STATION CODE": "SBB",
+        "STATION NAME": "SAHIBABAD"
+    },
+    {
+        "STATION CODE": "BGZ",
+        "STATION NAME": "BAHDURGRAH"
+    },
+    {
+        "STATION CODE": "NNO",
+        "STATION NAME": "NANGLOI"
+    },
+    {
+        "STATION CODE": "NUR",
+        "STATION NAME": "NARELA"
+    },
+    {
+        "STATION CODE": "TKD",
+        "STATION NAME": "TUGHLAKABAD"
+    },
+    {
+        "STATION CODE": "MDNR",
+        "STATION NAME": "MODINAGAR"
+    },
+    {
+        "STATION CODE": "NOLI",
+        "STATION NAME": "NOLI"
+    },
+    {
+        "STATION CODE": "GNU",
+        "STATION NAME": "GANAUR"
+    },
+    {
+        "STATION CODE": "FDN",
+        "STATION NAME": "FARIDABAD NEW TOWN"
+    },
+    {
+        "STATION CODE": "PTRD",
+        "STATION NAME": "PATAUDI ROAD"
+    },
+    {
+        "STATION CODE": "BTU",
+        "STATION NAME": "BRAUT"
+    },
+    {
+        "STATION CODE": "AMRO",
+        "STATION NAME": "AMROHA"
+    },
+    {
+        "STATION CODE": "PM",
+        "STATION NAME": "PALAM"
+    },
+    {
+        "STATION CODE": "DSB",
+        "STATION NAME": "DELHI SADAR BAZAR"
+    },
+    {
+        "STATION CODE": "JHS",
+        "STATION NAME": "JHANSI"
+    },
+    {
+        "STATION CODE": "MTJ",
+        "STATION NAME": "MATHURA"
+    },
+    {
+        "STATION CODE": "AF",
+        "STATION NAME": "AGRA FORT"
+    },
+    {
+        "STATION CODE": "ALJN",
+        "STATION NAME": "ALIGARH"
+    },
+    {
+        "STATION CODE": "COI",
+        "STATION NAME": "CHHEOKI"
+    },
+    {
+        "STATION CODE": "MZP",
+        "STATION NAME": "MIRZAPUR"
+    },
+    {
+        "STATION CODE": "ETW",
+        "STATION NAME": "ETAWAH"
+    },
+    {
+        "STATION CODE": "TDL",
+        "STATION NAME": "TUNDALA"
+    },
+    {
+        "STATION CODE": "BNDA",
+        "STATION NAME": "BANDA"
+    },
+    {
+        "STATION CODE": "MRA",
+        "STATION NAME": "MORENA"
+    },
+    {
+        "STATION CODE": "LAR",
+        "STATION NAME": "LALITPUR"
+    },
+    {
+        "STATION CODE": "CKTD",
+        "STATION NAME": "CHITRAKUT DHAM"
+    },
+    {
+        "STATION CODE": "MBA",
+        "STATION NAME": "MAHOBA"
+    },
+    {
+        "STATION CODE": "FTP",
+        "STATION NAME": "FATEHPUR"
+    },
+    {
+        "STATION CODE": "RKM",
+        "STATION NAME": "RAJA KI MANDI"
+    },
+    {
+        "STATION CODE": "MKP",
+        "STATION NAME": "MANIKPUR"
+    },
+    {
+        "STATION CODE": "ORAI",
+        "STATION NAME": "ORAI"
+    },
+    {
+        "STATION CODE": "KURJ",
+        "STATION NAME": "KHAJURAHO"
+    },
+    {
+        "STATION CODE": "PHD",
+        "STATION NAME": "PHAPHUND"
+    },
+    {
+        "STATION CODE": "DAA",
+        "STATION NAME": "DATIA"
+    },
+    {
+        "STATION CODE": "DHO",
+        "STATION NAME": "DHOLPUR JN."
+    },
+    {
+        "STATION CODE": "DBA",
+        "STATION NAME": "DABRA"
+    },
+    {
+        "STATION CODE": "DER",
+        "STATION NAME": "DADRI"
+    },
+    {
+        "STATION CODE": "KRJ",
+        "STATION NAME": "KHURJA"
+    },
+    {
+        "STATION CODE": "GKP",
+        "STATION NAME": "GORAKHPUR JN"
+    },
+    {
+        "STATION CODE": "LJN",
+        "STATION NAME": "LUCKNOW JN"
+    },
+    {
+        "STATION CODE": "CPR",
+        "STATION NAME": "CHHAPRA JN"
+    },
+    {
+        "STATION CODE": "SV",
+        "STATION NAME": "SIWAN"
+    },
+    {
+        "STATION CODE": "GD",
+        "STATION NAME": "GONDA JN"
+    },
+    {
+        "STATION CODE": "MUV",
+        "STATION NAME": "MANDUWADIH"
+    },
+    {
+        "STATION CODE": "BST",
+        "STATION NAME": "BASTI"
+    },
+    {
+        "STATION CODE": "AMH",
+        "STATION NAME": "AZAMGRAH"
+    },
+    {
+        "STATION CODE": "BUI",
+        "STATION NAME": "BALLIA"
+    },
+    {
+        "STATION CODE": "MAU",
+        "STATION NAME": "MAU JN"
+    },
+    {
+        "STATION CODE": "DEOS",
+        "STATION NAME": "DEORIA SADAR"
+    },
+    {
+        "STATION CODE": "KGM",
+        "STATION NAME": "KATHGODAM"
+    },
+    {
+        "STATION CODE": "KLD",
+        "STATION NAME": "KHALILABAD"
+    },
+    {
+        "STATION CODE": "FBD",
+        "STATION NAME": "FARRUKHABAD"
+    },
+    {
+        "STATION CODE": "GCT",
+        "STATION NAME": "GHAZIPUR CITY"
+    },
+    {
+        "STATION CODE": "RUPC",
+        "STATION NAME": "RUDRAPUR CIRY"
+    },
+    {
+        "STATION CODE": "BLTR",
+        "STATION NAME": "BETLTHARA ROAD"
+    },
+    {
+        "STATION CODE": "BNZ",
+        "STATION NAME": "BADSHAHNAGAR"
+    },
+    {
+        "STATION CODE": "KSJ",
+        "STATION NAME": "KASGANJ JN."
+    },
+    {
+        "STATION CODE": "KJN",
+        "STATION NAME": "KANNAUJ"
+    },
+    {
+        "STATION CODE": "BCY",
+        "STATION NAME": "VARANASI"
+    },
+    {
+        "STATION CODE": "BTT",
+        "STATION NAME": "BHATNI"
+    },
+    {
+        "STATION CODE": "LKU",
+        "STATION NAME": "LALKUAN JN."
+    },
+    {
+        "STATION CODE": "HDW",
+        "STATION NAME": "HALDWANI"
+    },
+    {
+        "STATION CODE": "MUR",
+        "STATION NAME": "MANKAPUR JN."
+    },
+    {
+        "STATION CODE": "KPV",
+        "STATION NAME": "KASHIPUR"
+    },
+    {
+        "STATION CODE": "PBE",
+        "STATION NAME": "PILIBHIT JN."
+    },
+    {
+        "STATION CODE": "BC",
+        "STATION NAME": "BAREILLY CITY"
+    },
+    {
+        "STATION CODE": "GHY",
+        "STATION NAME": "GUWAHATI"
+    },
+    {
+        "STATION CODE": "NJP",
+        "STATION NAME": "NEW JALPAIGURI"
+    },
+    {
+        "STATION CODE": "KIR",
+        "STATION NAME": "KATIHAR"
+    },
+    {
+        "STATION CODE": "KYQ",
+        "STATION NAME": "KAMAKHYA"
+    },
+    {
+        "STATION CODE": "DMV",
+        "STATION NAME": "DIMAPUR"
+    },
+    {
+        "STATION CODE": "KNE",
+        "STATION NAME": "KISHANGANJ"
+    },
+    {
+        "STATION CODE": "NCB",
+        "STATION NAME": "NEW COOCHBEHAR"
+    },
+    {
+        "STATION CODE": "NTSK",
+        "STATION NAME": "NEW TINSUKIA"
+    },
+    {
+        "STATION CODE": "DBRT",
+        "STATION NAME": "DIBRUGARH TOWN"
+    },
+    {
+        "STATION CODE": "NBQ",
+        "STATION NAME": "NEW BONGAIGAON"
+    },
+    {
+        "STATION CODE": "RNY",
+        "STATION NAME": "RANGIYA JN."
+    },
+    {
+        "STATION CODE": "MXN",
+        "STATION NAME": "MARIYANI JN."
+    },
+    {
+        "STATION CODE": "NOQ",
+        "STATION NAME": "NEW ALIPURDUAR"
+    },
+    {
+        "STATION CODE": "BOE",
+        "STATION NAME": "BARSOI JN."
+    },
+    {
+        "STATION CODE": "DBRG",
+        "STATION NAME": "DIBRUGARH"
+    },
+    {
+        "STATION CODE": "SCL",
+        "STATION NAME": "SILCHAR"
+    },
+    {
+        "STATION CODE": "JBN",
+        "STATION NAME": "JOGBANI"
+    },
+    {
+        "STATION CODE": "LMG",
+        "STATION NAME": "LUMDING"
+    },
+    {
+        "STATION CODE": "RGJ",
+        "STATION NAME": "RAIGANJ"
+    },
+    {
+        "STATION CODE": "BPRD",
+        "STATION NAME": "BARPETA ROAD"
+    },
+    {
+        "STATION CODE": "APDJ",
+        "STATION NAME": "ALIPURDUAR JN."
+    },
+    {
+        "STATION CODE": "DQG",
+        "STATION NAME": "DHUPGURI"
+    },
+    {
+        "STATION CODE": "KOJ",
+        "STATION NAME": "KOKRAJHAR"
+    },
+    {
+        "STATION CODE": "SGUJ",
+        "STATION NAME": "SILIGURI JN."
+    },
+    {
+        "STATION CODE": "PRNA",
+        "STATION NAME": "PURNEA"
+    },
+    {
+        "STATION CODE": "ARQ",
+        "STATION NAME": "ARARIA COURT"
+    },
+    {
+        "STATION CODE": "BKN",
+        "STATION NAME": "BIKANER"
+    },
+    {
+        "STATION CODE": "ABR",
+        "STATION NAME": "ABU ROAD"
+    },
+    {
+        "STATION CODE": "RE",
+        "STATION NAME": "REWARI"
+    },
+    {
+        "STATION CODE": "AWR",
+        "STATION NAME": "ALWAR"
+    },
+    {
+        "STATION CODE": "FA",
+        "STATION NAME": "FALNA"
+    },
+    {
+        "STATION CODE": "SGNR",
+        "STATION NAME": "SRI GANGA NAGAR"
+    },
+    {
+        "STATION CODE": "HSR",
+        "STATION NAME": "HISAR"
+    },
+    {
+        "STATION CODE": "JSM",
+        "STATION NAME": "JAISALMER"
+    },
+    {
+        "STATION CODE": "BHL",
+        "STATION NAME": "BHILWARA"
+    },
+    {
+        "STATION CODE": "BKI",
+        "STATION NAME": "BANDIKUI"
+    },
+    {
+        "STATION CODE": "SOG",
+        "STATION NAME": "SURATGARH"
+    },
+    {
+        "STATION CODE": "NGO",
+        "STATION NAME": "NAGAUR"
+    },
+    {
+        "STATION CODE": "MJ",
+        "STATION NAME": "MARWAR JN."
+    },
+    {
+        "STATION CODE": "PMY",
+        "STATION NAME": "PALI MARWAR"
+    },
+    {
+        "STATION CODE": "BME",
+        "STATION NAME": "BARMER"
+    },
+    {
+        "STATION CODE": "BGKT",
+        "STATION NAME": "BHAGAR KI KOTHI"
+    },
+    {
+        "STATION CODE": "LGH",
+        "STATION NAME": "LALGARH"
+    },
+    {
+        "STATION CODE": "HMH",
+        "STATION NAME": "HANUMANGARH JN."
+    },
+    {
+        "STATION CODE": "BNW",
+        "STATION NAME": "BHIWANI"
+    },
+    {
+        "STATION CODE": "MTD",
+        "STATION NAME": "MERTA ROAD"
+    },
+    {
+        "STATION CODE": "DO",
+        "STATION NAME": "DAUSA"
+    },
+    {
+        "STATION CODE": "KSG",
+        "STATION NAME": "KISHANGARH"
+    },
+    {
+        "STATION CODE": "FL",
+        "STATION NAME": "PHULERA"
+    },
+    {
+        "STATION CODE": "DPA",
+        "STATION NAME": "DURGAPURA"
+    },
+    {
+        "STATION CODE": "BER",
+        "STATION NAME": "BEAWAR"
+    },
+    {
+        "STATION CODE": "SSA",
+        "STATION NAME": "SIRSA"
+    },
+    {
+        "STATION CODE": "MAS",
+        "STATION NAME": "CHENNAI CENTRAL"
+    },
+    {
+        "STATION CODE": "MS",
+        "STATION NAME": "CHENNAI EGMORE"
+    },
+    {
+        "STATION CODE": "TBM",
+        "STATION NAME": "TAMBRAM"
+    },
+    {
+        "STATION CODE": "CBE",
+        "STATION NAME": "COIMBATORE JN."
+    },
+    {
+        "STATION CODE": "TVC",
+        "STATION NAME": "TIRUVANANTHAPURAM CENTRAL"
+    },
+    {
+        "STATION CODE": "MDU",
+        "STATION NAME": "MADURAI JN."
+    },
+    {
+        "STATION CODE": "CLT",
+        "STATION NAME": "KOZHIKKODE"
+    },
+    {
+        "STATION CODE": "KPD",
+        "STATION NAME": "KATPADI"
+    },
+    {
+        "STATION CODE": "TCR",
+        "STATION NAME": "THRISUR"
+    },
+    {
+        "STATION CODE": "CGL",
+        "STATION NAME": "CHENGALPATTU JN."
+    },
+    {
+        "STATION CODE": "AJJ",
+        "STATION NAME": "ARAKKONAM JN."
+    },
+    {
+        "STATION CODE": "TRL",
+        "STATION NAME": "TIRUVALLUR"
+    },
+    {
+        "STATION CODE": "TPJ",
+        "STATION NAME": "TIRUCHCHIRAPPALLI JN"
+    },
+    {
+        "STATION CODE": "TEN",
+        "STATION NAME": "TIRUNELVELI JN."
+    },
+    {
+        "STATION CODE": "MAQ",
+        "STATION NAME": "MANGALORE CENTRAL"
+    },
+    {
+        "STATION CODE": "ED",
+        "STATION NAME": "ERODE JN"
+    },
+    {
+        "STATION CODE": "SA",
+        "STATION NAME": "SALEM JN."
+    },
+    {
+        "STATION CODE": "CAN",
+        "STATION NAME": "KANNUR"
+    },
+    {
+        "STATION CODE": "ERN",
+        "STATION NAME": "ERANIEL"
+    },
+    {
+        "STATION CODE": "TUP",
+        "STATION NAME": "TIRUPPUR"
+    },
+    {
+        "STATION CODE": "AWY",
+        "STATION NAME": "ALUVA"
+    },
+    {
+        "STATION CODE": "PGT",
+        "STATION NAME": "PALAKKAD JN"
+    },
+    {
+        "STATION CODE": "QLN",
+        "STATION NAME": "KOLLAM JN"
+    },
+    {
+        "STATION CODE": "KTYM",
+        "STATION NAME": "KOTTAYAM"
+    },
+    {
+        "STATION CODE": "SRR",
+        "STATION NAME": "SHORANUR JN"
+    },
+    {
+        "STATION CODE": "CNGR",
+        "STATION NAME": "CHENGANNUR"
+    },
+    {
+        "STATION CODE": "NCJ",
+        "STATION NAME": "NAGERCOIL JN."
+    },
+    {
+        "STATION CODE": "KYJ",
+        "STATION NAME": "KAYANKULAM JN"
+    },
+    {
+        "STATION CODE": "TLY",
+        "STATION NAME": "THALASSERY"
+    },
+    {
+        "STATION CODE": "TJ",
+        "STATION NAME": "THANJAVUR JN"
+    },
+    {
+        "STATION CODE": "MAJN",
+        "STATION NAME": "MANGALORE JN"
+    },
+    {
+        "STATION CODE": "DG",
+        "STATION NAME": "DINDIGUL JN"
+    },
+    {
+        "STATION CODE": "RMM",
+        "STATION NAME": "RAMESWARAM"
+    },
+    {
+        "STATION CODE": "TN",
+        "STATION NAME": "TUTIKORIN"
+    },
+    {
+        "STATION CODE": "JTJ",
+        "STATION NAME": "JOLARPATTAI"
+    },
+    {
+        "STATION CODE": "TIR",
+        "STATION NAME": "TIRUR"
+    },
+    {
+        "STATION CODE": "VM",
+        "STATION NAME": "VILLUPURAM JN"
+    },
+    {
+        "STATION CODE": "KCVL",
+        "STATION NAME": "KOCHUVALLI"
+    },
+    {
+        "STATION CODE": "ALLP",
+        "STATION NAME": "ALPPUZHA"
+    },
+    {
+        "STATION CODE": "PER",
+        "STATION NAME": "PERAMBUR"
+    },
+    {
+        "STATION CODE": "MBM",
+        "STATION NAME": "MAMBALAM"
+    },
+    {
+        "STATION CODE": "GI",
+        "STATION NAME": "GUDUVANCHERI"
+    },
+    {
+        "STATION CODE": "PRGL",
+        "STATION NAME": "PERUNGALATHUR"
+    },
+    {
+        "STATION CODE": "CAPE",
+        "STATION NAME": "KANNIYAKUMARI"
+    },
+    {
+        "STATION CODE": "BDJ",
+        "STATION NAME": "VADAKARA"
+    },
+    {
+        "STATION CODE": "KGQ",
+        "STATION NAME": "KASARGOD"
+    },
+    {
+        "STATION CODE": "TRVL",
+        "STATION NAME": "TIRUVALLA"
+    },
+    {
+        "STATION CODE": "KMU",
+        "STATION NAME": "KUMBAKONAM"
+    },
+    {
+        "STATION CODE": "PAY",
+        "STATION NAME": "PAYYANNUR"
+    },
+    {
+        "STATION CODE": "CVP",
+        "STATION NAME": "KOVILPATTI"
+    },
+    {
+        "STATION CODE": "VPT",
+        "STATION NAME": "VIRUDHUNAGAR JN"
+    },
+    {
+        "STATION CODE": "MV",
+        "STATION NAME": "MAYILADUTHURAI JN"
+    },
+    {
+        "STATION CODE": "NGT",
+        "STATION NAME": "NAGAPPATTINAM"
+    },
+    {
+        "STATION CODE": "KZE",
+        "STATION NAME": "KANHANGAD"
+    },
+    {
+        "STATION CODE": "KRR",
+        "STATION NAME": "KARUR JN."
+    },
+    {
+        "STATION CODE": "RMD",
+        "STATION NAME": "RAMANATHAPURAM"
+    },
+    {
+        "STATION CODE": "KTU",
+        "STATION NAME": "KUTTIPURAM"
+    },
+    {
+        "STATION CODE": "MTP",
+        "STATION NAME": "METTUPALAIYAM"
+    },
+    {
+        "STATION CODE": "CGY",
+        "STATION NAME": "CHANGANACHERI"
+    },
+    {
+        "STATION CODE": "VAK",
+        "STATION NAME": "VARKALASHIVAGIRI"
+    },
+    {
+        "STATION CODE": "TRT",
+        "STATION NAME": "TIRUTTANI"
+    },
+    {
+        "STATION CODE": "SKL",
+        "STATION NAME": "SINGAPERUMALKOIL"
+    },
+    {
+        "STATION CODE": "AFK",
+        "STATION NAME": "ANGAMALI FOR KALADI"
+    },
+    {
+        "STATION CODE": "HYB",
+        "STATION NAME": "HYDERABAD"
+    },
+    {
+        "STATION CODE": "KCG",
+        "STATION NAME": "KACHEGUDA"
+    },
+    {
+        "STATION CODE": "NED",
+        "STATION NAME": "HUZUR SAHEB NANDED"
+    },
+    {
+        "STATION CODE": "RJY",
+        "STATION NAME": "RAJAHMUNDRY"
+    },
+    {
+        "STATION CODE": "AWB",
+        "STATION NAME": "AURANGABAD"
+    },
+    {
+        "STATION CODE": "RU",
+        "STATION NAME": "RENIGUNTA"
+    },
+    {
+        "STATION CODE": "GNT",
+        "STATION NAME": "GUNTUR"
+    },
+    {
+        "STATION CODE": "WL",
+        "STATION NAME": "WARANGAL"
+    },
+    {
+        "STATION CODE": "SLO",
+        "STATION NAME": "SAMALKOT"
+    },
+    {
+        "STATION CODE": "KZJ",
+        "STATION NAME": "KAZIPET JN"
+    },
+    {
+        "STATION CODE": "OGL",
+        "STATION NAME": "ONGOLE"
+    },
+    {
+        "STATION CODE": "KMT",
+        "STATION NAME": "KHAMMAM"
+    },
+    {
+        "STATION CODE": "GTL",
+        "STATION NAME": "GUNTAKAL"
+    },
+    {
+        "STATION CODE": "GDR",
+        "STATION NAME": "GUDUR"
+    },
+    {
+        "STATION CODE": "CCT",
+        "STATION NAME": "KAKINADA TN."
+    },
+    {
+        "STATION CODE": "RC",
+        "STATION NAME": "RAICHUR"
+    },
+    {
+        "STATION CODE": "PBN",
+        "STATION NAME": "PARBHANI"
+    },
+    {
+        "STATION CODE": "NSL",
+        "STATION NAME": "NAGARSOL"
+    },
+    {
+        "STATION CODE": "TEL",
+        "STATION NAME": "TENALI"
+    },
+    {
+        "STATION CODE": "ATP",
+        "STATION NAME": "ANATPUR"
+    },
+    {
+        "STATION CODE": "NZB",
+        "STATION NAME": "NIZAMABAD"
+    },
+    {
+        "STATION CODE": "YG",
+        "STATION NAME": "YADGIR"
+    },
+    {
+        "STATION CODE": "EE",
+        "STATION NAME": "ELURU"
+    },
+    {
+        "STATION CODE": "BVRT",
+        "STATION NAME": "BHIMAVARAM TN."
+    },
+    {
+        "STATION CODE": "HX",
+        "STATION NAME": "CUDDAPAH"
+    },
+    {
+        "STATION CODE": "LPI",
+        "STATION NAME": "LINGAMPALLI"
+    },
+    {
+        "STATION CODE": "KRNT",
+        "STATION NAME": "KURNOOL TN"
+    },
+    {
+        "STATION CODE": "AKP",
+        "STATION NAME": "ANAKAPALLI"
+    },
+    {
+        "STATION CODE": "J",
+        "STATION NAME": "JALNA"
+    },
+    {
+        "STATION CODE": "TDD",
+        "STATION NAME": "TADEPALLIGUDEM"
+    },
+    {
+        "STATION CODE": "CLX",
+        "STATION NAME": "CHIRALA"
+    },
+    {
+        "STATION CODE": "TUNI",
+        "STATION NAME": "TUNI"
+    },
+    {
+        "STATION CODE": "MCI",
+        "STATION NAME": "MANCHIRYAL"
+    },
+    {
+        "STATION CODE": "BIDR",
+        "STATION NAME": "BIDAR"
+    },
+    {
+        "STATION CODE": "AD",
+        "STATION NAME": "ADONI"
+    },
+    {
+        "STATION CODE": "COA",
+        "STATION NAME": "KAKINADA PORT (NEW)"
+    },
+    {
+        "STATION CODE": "RDM",
+        "STATION NAME": "RAMAGUNDAM"
+    },
+    {
+        "STATION CODE": "DMM",
+        "STATION NAME": "DHARMAVARAM"
+    },
+    {
+        "STATION CODE": "NS",
+        "STATION NAME": "NARASAPUR"
+    },
+    {
+        "STATION CODE": "BDCR",
+        "STATION NAME": "BHADRACHALAM RD."
+    },
+    {
+        "STATION CODE": "MALM",
+        "STATION NAME": "MANTRALAYAM RD."
+    },
+    {
+        "STATION CODE": "GDV",
+        "STATION NAME": "GUDIVADA"
+    },
+    {
+        "STATION CODE": "MABD",
+        "STATION NAME": "MAHBUBABAD"
+    },
+    {
+        "STATION CODE": "BMT",
+        "STATION NAME": "BEGUMPET"
+    },
+    {
+        "STATION CODE": "NDL",
+        "STATION NAME": "NANDYAL"
+    },
+    {
+        "STATION CODE": "TDU",
+        "STATION NAME": "TANDUR"
+    },
+    {
+        "STATION CODE": "CTO",
+        "STATION NAME": "CHITTOOR"
+    },
+    {
+        "STATION CODE": "VKB",
+        "STATION NAME": "VIKARABAD"
+    },
+    {
+        "STATION CODE": "RAL",
+        "STATION NAME": "REPALLI"
+    },
+    {
+        "STATION CODE": "TATA",
+        "STATION NAME": "TATANAGAR"
+    },
+    {
+        "STATION CODE": "KGP",
+        "STATION NAME": "KHARAGPUR"
+    },
+    {
+        "STATION CODE": "ROU",
+        "STATION NAME": "ROURKELA"
+    },
+    {
+        "STATION CODE": "HTE",
+        "STATION NAME": "HATIA"
+    },
+    {
+        "STATION CODE": "SHM",
+        "STATION NAME": "SHALIMAR"
+    },
+    {
+        "STATION CODE": "JSG",
+        "STATION NAME": "JHARSUGUDA"
+    },
+    {
+        "STATION CODE": "BKSC",
+        "STATION NAME": "BOKARO STEEL CITY"
+    },
+    {
+        "STATION CODE": "BLS",
+        "STATION NAME": "BALASORE"
+    },
+    {
+        "STATION CODE": "CKP",
+        "STATION NAME": "CHAKRADHARPUR"
+    },
+    {
+        "STATION CODE": "PRR",
+        "STATION NAME": "PURULIA JN."
+    },
+    {
+        "STATION CODE": "DGHA",
+        "STATION NAME": "DIGHA"
+    },
+    {
+        "STATION CODE": "BQA",
+        "STATION NAME": "BANKURA JN."
+    },
+    {
+        "STATION CODE": "MDN",
+        "STATION NAME": "MIDNAPUR"
+    },
+    {
+        "STATION CODE": "ADRA",
+        "STATION NAME": "ADRA"
+    },
+    {
+        "STATION CODE": "JGM",
+        "STATION NAME": "JHARGRAM"
+    },
+    {
+        "STATION CODE": "R",
+        "STATION NAME": "RAIPUR"
+    },
+    {
+        "STATION CODE": "BSP",
+        "STATION NAME": "BILASPUR"
+    },
+    {
+        "STATION CODE": "DURG",
+        "STATION NAME": "DURG"
+    },
+    {
+        "STATION CODE": "G",
+        "STATION NAME": "GONDIA"
+    },
+    {
+        "STATION CODE": "RIG",
+        "STATION NAME": "RAIGHARH"
+    },
+    {
+        "STATION CODE": "CPH",
+        "STATION NAME": "CPH"
+    },
+    {
+        "STATION CODE": "APR",
+        "STATION NAME": "ANUPPUR"
+    },
+    {
+        "STATION CODE": "RJN",
+        "STATION NAME": "RAJNANDGAON"
+    },
+    {
+        "STATION CODE": "SDL",
+        "STATION NAME": "SHAHDOL"
+    },
+    {
+        "STATION CODE": "BYT",
+        "STATION NAME": "BHATAPARA"
+    },
+    {
+        "STATION CODE": "KRBA",
+        "STATION NAME": "KORBA"
+    },
+    {
+        "STATION CODE": "BPHB",
+        "STATION NAME": "BHILAI POWER HOUSE"
+    },
+    {
+        "STATION CODE": "ABKP",
+        "STATION NAME": "AMBIKAPUR"
+    },
+    {
+        "STATION CODE": "ITR",
+        "STATION NAME": "ITWARI"
+    },
+    {
+        "STATION CODE": "DGG",
+        "STATION NAME": "DONGARGADH"
+    },
+    {
+        "STATION CODE": "MYS",
+        "STATION NAME": "MYSORE"
+    },
+    {
+        "STATION CODE": "UBL",
+        "STATION NAME": "HUBLI JUNCTION"
+    },
+    {
+        "STATION CODE": "KJM",
+        "STATION NAME": "KRISHNARAJAPURAM"
+    },
+    {
+        "STATION CODE": "VSG",
+        "STATION NAME": "VASCO-DA-GAMA"
+    },
+    {
+        "STATION CODE": "BAY",
+        "STATION NAME": "BELLARY JN."
+    },
+    {
+        "STATION CODE": "DVG",
+        "STATION NAME": "DAVANGERE"
+    },
+    {
+        "STATION CODE": "BWT",
+        "STATION NAME": "BANGARAPET"
+    },
+    {
+        "STATION CODE": "MYA",
+        "STATION NAME": "MANDYA"
+    },
+    {
+        "STATION CODE": "HPT",
+        "STATION NAME": "HOSPET JN."
+    },
+    {
+        "STATION CODE": "KGI",
+        "STATION NAME": "KENGERI"
+    },
+    {
+        "STATION CODE": "BJP",
+        "STATION NAME": "BIJAPUR"
+    },
+    {
+        "STATION CODE": "SSPN",
+        "STATION NAME": "SRISATYASAIPRASHANTHINILAYAM"
+    },
+    {
+        "STATION CODE": "SMET",
+        "STATION NAME": "SHIMOGA TN."
+    },
+    {
+        "STATION CODE": "GDG",
+        "STATION NAME": "GADAG JN."
+    },
+    {
+        "STATION CODE": "ASK",
+        "STATION NAME": "ARSIKERE"
+    },
+    {
+        "STATION CODE": "YNK",
+        "STATION NAME": "YELAHANKA"
+    },
+    {
+        "STATION CODE": "HSRA",
+        "STATION NAME": "HOSUR"
+    },
+    {
+        "STATION CODE": "TK",
+        "STATION NAME": "TUMKUR"
+    },
+    {
+        "STATION CODE": "MLO",
+        "STATION NAME": "MALUR"
+    },
+    {
+        "STATION CODE": "CPT",
+        "STATION NAME": "CHANNAPATNA"
+    },
+    {
+        "STATION CODE": "RMGM",
+        "STATION NAME": "RAMANAGARAM"
+    },
+    {
+        "STATION CODE": "WFD",
+        "STATION NAME": "WHITEFIELD"
+    },
+    {
+        "STATION CODE": "NTW",
+        "STATION NAME": "NANJANGUD TN"
+    },
+    {
+        "STATION CODE": "KPN",
+        "STATION NAME": "KUPPAM"
+    },
+    {
+        "STATION CODE": "BRC",
+        "STATION NAME": "VADODARA JN."
+    },
+    {
+        "STATION CODE": "UJN",
+        "STATION NAME": "UJJAIN"
+    },
+    {
+        "STATION CODE": "NVS",
+        "STATION NAME": "NAVSARI"
+    },
+    {
+        "STATION CODE": "RJT",
+        "STATION NAME": "RAJKOT"
+    },
+    {
+        "STATION CODE": "VAPI",
+        "STATION NAME": "VAPI"
+    },
+    {
+        "STATION CODE": "RTM",
+        "STATION NAME": "RATLAM"
+    },
+    {
+        "STATION CODE": "JAM",
+        "STATION NAME": "JAMNAGAR"
+    },
+    {
+        "STATION CODE": "BH",
+        "STATION NAME": "BHARUCH JN."
+    },
+    {
+        "STATION CODE": "GIMB",
+        "STATION NAME": "GANDHIDHAM"
+    },
+    {
+        "STATION CODE": "BHUJ",
+        "STATION NAME": "BHUJ"
+    },
+    {
+        "STATION CODE": "ANND",
+        "STATION NAME": "ANAND"
+    },
+    {
+        "STATION CODE": "COR",
+        "STATION NAME": "CHITTORGARH"
+    },
+    {
+        "STATION CODE": "AKV",
+        "STATION NAME": "ANKLESHWAR"
+    },
+    {
+        "STATION CODE": "ND",
+        "STATION NAME": "NADIAD"
+    },
+    {
+        "STATION CODE": "BIM",
+        "STATION NAME": "BILIMORA"
+    },
+    {
+        "STATION CODE": "VRL",
+        "STATION NAME": "VERAVAL"
+    },
+    {
+        "STATION CODE": "BVC",
+        "STATION NAME": "BHAVNAGAR"
+    },
+    {
+        "STATION CODE": "DWK",
+        "STATION NAME": "DWARKA"
+    },
+    {
+        "STATION CODE": "DHD",
+        "STATION NAME": "DAHOD"
+    },
+    {
+        "STATION CODE": "NAD",
+        "STATION NAME": "NAGDA"
+    },
+    {
+        "STATION CODE": "SUNR",
+        "STATION NAME": "SURENDRANAGAR"
+    },
+    {
+        "STATION CODE": "DWX",
+        "STATION NAME": "DEWAS"
+    },
+    {
+        "STATION CODE": "JND",
+        "STATION NAME": "JUNAGARH"
+    },
+    {
+        "STATION CODE": "WKR",
+        "STATION NAME": "WANKANER"
+    },
+    {
+        "STATION CODE": "VG",
+        "STATION NAME": "VIRAMGAM"
+    },
+    {
+        "STATION CODE": "SIOB",
+        "STATION NAME": "SAMAKHIALI"
+    },
+    {
+        "STATION CODE": "NMH",
+        "STATION NAME": "NIMACH"
+    },
+    {
+        "STATION CODE": "KSB",
+        "STATION NAME": "KOSAMBA"
+    },
+    {
+        "STATION CODE": "MHD",
+        "STATION NAME": "MAHEMADABAD & KHEDA ROAD"
+    },
+    {
+        "STATION CODE": "BTD",
+        "STATION NAME": "BOTAD"
+    },
+    {
+        "STATION CODE": "MYG",
+        "STATION NAME": "MIYAGAM KARJAN JN."
+    },
+    {
+        "STATION CODE": "UBR",
+        "STATION NAME": "UMBERGAON"
+    },
+    {
+        "STATION CODE": "KIM",
+        "STATION NAME": "KIM"
+    },
+    {
+        "STATION CODE": "VR",
+        "STATION NAME": "VIRAR"
+    },
+    {
+        "STATION CODE": "BYR",
+        "STATION NAME": "BHAYANDAR"
+    },
+    {
+        "STATION CODE": "CCG",
+        "STATION NAME": "CHURCHGATE"
+    },
+    {
+        "STATION CODE": "BSR",
+        "STATION NAME": "VASAI ROAD"
+    },
+    {
+        "STATION CODE": "NSP",
+        "STATION NAME": "NALLASOPARA"
+    },
+    {
+        "STATION CODE": "MDD",
+        "STATION NAME": "MALAD"
+    },
+    {
+        "STATION CODE": "GMN",
+        "STATION NAME": "GOREGAON"
+    },
+    {
+        "STATION CODE": "VTN",
+        "STATION NAME": "VAITARANA"
+    },
+    {
+        "STATION CODE": "KILE",
+        "STATION NAME": "KANDIVALI"
+    },
+    {
+        "STATION CODE": "VLP",
+        "STATION NAME": "VILE PARLEY"
+    },
+    {
+        "STATION CODE": "BOR",
+        "STATION NAME": "BOISAR"
+    },
+    {
+        "STATION CODE": "MIRA",
+        "STATION NAME": "MIRA ROAD"
+    },
+    {
+        "STATION CODE": "STC",
+        "STATION NAME": "SANTACRUZ"
+    },
+    {
+        "STATION CODE": "JOS",
+        "STATION NAME": "JOGESHWARI"
+    },
+    {
+        "STATION CODE": "PLG",
+        "STATION NAME": "PALGHAR"
+    },
+    {
+        "STATION CODE": "DIC",
+        "STATION NAME": "DAHISAR"
+    },
+    {
+        "STATION CODE": "MM",
+        "STATION NAME": "MAHIM"
+    },
+    {
+        "STATION CODE": "KHAR",
+        "STATION NAME": "KHAR ROAD"
+    },
+    {
+        "STATION CODE": "GTR",
+        "STATION NAME": "GRANT ROAD"
+    },
+    {
+        "STATION CODE": "DRD",
+        "STATION NAME": "DAHANU RAOD"
+    },
+    {
+        "STATION CODE": "EPR",
+        "STATION NAME": "ELPHINSTONE ROAD"
+    },
+    {
+        "STATION CODE": "CYR",
+        "STATION NAME": "CHARNI ROAD"
+    },
+    {
+        "STATION CODE": "JBP",
+        "STATION NAME": "JABALPUR"
+    },
+    {
+        "STATION CODE": "STA",
+        "STATION NAME": "SATNA"
+    },
+    {
+        "STATION CODE": "KTE",
+        "STATION NAME": "KATNI"
+    },
+    {
+        "STATION CODE": "REWA",
+        "STATION NAME": "REWA"
+    },
+    {
+        "STATION CODE": "SWM",
+        "STATION NAME": "SAWAIMADHOPUR"
+    },
+    {
+        "STATION CODE": "SGO",
+        "STATION NAME": "SAUGOR"
+    },
+    {
+        "STATION CODE": "BINA",
+        "STATION NAME": "BINA"
+    },
+    {
+        "STATION CODE": "BTE",
+        "STATION NAME": "BHARATPUR"
+    },
+    {
+        "STATION CODE": "MYR",
+        "STATION NAME": "MAIHAR"
+    },
+    {
+        "STATION CODE": "DMO",
+        "STATION NAME": "DAMOH"
+    },
+    {
+        "STATION CODE": "GUNA",
+        "STATION NAME": "GUNA"
+    },
+    {
+        "STATION CODE": "PPI",
+        "STATION NAME": "PIPARIYA"
+    },
+    {
+        "STATION CODE": "GGC",
+        "STATION NAME": "GANGAPUR CITY"
+    },
+    {
+        "STATION CODE": "BHS",
+        "STATION NAME": "VIDISHA"
+    },
+    {
+        "STATION CODE": "HBD",
+        "STATION NAME": "HOSHANGABAD"
+    },
+    {
+        "STATION CODE": "NU",
+        "STATION NAME": "NARSHINGHPUR"
+    },
+    {
+        "STATION CODE": "HAN",
+        "STATION NAME": "HINDAUN CITY"
+    },
+    {
+        "STATION CODE": "BAQ",
+        "STATION NAME": "GANJBASODA"
+    },
+    {
+        "STATION CODE": "DKNT",
+        "STATION NAME": "DAKANIYA TALAV"
+    },
+    {
+        "STATION CODE": "PGMD",
+        "STATION NAME": "PRAGATI MAIDAN"
+    },
+    {
+        "STATION CODE": "DBSI",
+        "STATION NAME": "DAYA BASTI"
+    },
+    {
+        "STATION CODE": "KRTN",
+        "STATION NAME": "KIRTI NAGAR"
+    },
+    {
+        "STATION CODE": "NRVR",
+        "STATION NAME": "NARAINA VIHAR"
+    },
+    {
+        "STATION CODE": "DLPI",
+        "STATION NAME": "DELHI INDERPURI"
+    },
+    {
+        "STATION CODE": "BRSQ",
+        "STATION NAME": "BRAR SQUARE"
+    },
+    {
+        "STATION CODE": "SDPR",
+        "STATION NAME": "SARDAR PATEL MARG"
+    },
+    {
+        "STATION CODE": "SOJ",
+        "STATION NAME": "SAROJINI NAGAR"
+    },
+    {
+        "STATION CODE": "LDCY",
+        "STATION NAME": "LODHI COLONY"
+    },
+    {
+        "STATION CODE": "SWNR",
+        "STATION NAME": "SEWA NAGAR"
+    },
+    {
+        "STATION CODE": "PZA",
+        "STATION NAME": "PALAVANTANGAL"
+    },
+    {
+        "STATION CODE": "AVD",
+        "STATION NAME": "AVADI"
+    },
+    {
+        "STATION CODE": "BZN",
+        "STATION NAME": "BAGNAN"
+    },
+    {
+        "STATION CODE": "PKU",
+        "STATION NAME": "PANSKURA"
+    },
+    {
+        "STATION CODE": "MCA",
+        "STATION NAME": "MECHEDA"
+    },
+    {
+        "STATION CODE": "VLCY",
+        "STATION NAME": "VELACHERY"
+    },
+    {
+        "STATION CODE": "PRGD",
+        "STATION NAME": "PERUNGUDI"
+    },
+    {
+        "STATION CODE": "TRMN",
+        "STATION NAME": "TARAMANI"
+    },
+    {
+        "STATION CODE": "TYMR",
+        "STATION NAME": "THIRUVANMIYUR"
+    },
+    {
+        "STATION CODE": "INDR",
+        "STATION NAME": "INDIRA NAGAR"
+    },
+    {
+        "STATION CODE": "KTBR",
+        "STATION NAME": "KASTURBA NAGAR"
+    },
+    {
+        "STATION CODE": "KTPM",
+        "STATION NAME": "KOTTURPURAM"
+    },
+    {
+        "STATION CODE": "GWGR",
+        "STATION NAME": "GREENWAYS ROAD"
+    },
+    {
+        "STATION CODE": "MNDY",
+        "STATION NAME": "MANDAVELI"
+    },
+    {
+        "STATION CODE": "MTMY",
+        "STATION NAME": "THIRUMAYILAI"
+    },
+    {
+        "STATION CODE": "MLHS",
+        "STATION NAME": "LIGHT HOUSE"
+    },
+    {
+        "STATION CODE": "MTCN",
+        "STATION NAME": "THIRUVALLIKENI"
+    },
+    {
+        "STATION CODE": "MCPK",
+        "STATION NAME": "CHEPAUK"
+    },
+    {
+        "STATION CODE": "MCPT",
+        "STATION NAME": "CHINTADRIPET"
+    },
+    {
+        "STATION CODE": "MPKT",
+        "STATION NAME": "CHENNAI PARK TOWN"
+    },
+    {
+        "STATION CODE": "GDY",
+        "STATION NAME": "GUINDY"
+    },
+    {
+        "STATION CODE": "SP",
+        "STATION NAME": "SAIDAPET"
+    },
+    {
+        "STATION CODE": "MKK",
+        "STATION NAME": "KODAMBAKKAM"
+    },
+    {
+        "STATION CODE": "NBK",
+        "STATION NAME": "NUNGAMBAKKAM"
+    },
+    {
+        "STATION CODE": "MSC",
+        "STATION NAME": "CHETPUT"
+    },
+    {
+        "STATION CODE": "PEW",
+        "STATION NAME": "PERAMBUR LOCO WORKS"
+    },
+    {
+        "STATION CODE": "PCW",
+        "STATION NAME": "PERAMBUR CARRIAGE WORKS"
+    },
+    {
+        "STATION CODE": "VJM",
+        "STATION NAME": "VYASARPADI JEEVA"
+    },
+    {
+        "STATION CODE": "TNP",
+        "STATION NAME": "TONDIARPET"
+    },
+    {
+        "STATION CODE": "KOK",
+        "STATION NAME": "KORUKKUPET"
+    },
+    {
+        "STATION CODE": "MPK",
+        "STATION NAME": "CHENNAI PARK"
+    },
+    {
+        "STATION CODE": "MSF",
+        "STATION NAME": "CHENNAI FORT"
+    },
+    {
+        "STATION CODE": "WST",
+        "STATION NAME": "WASHERMANPET"
+    },
+    {
+        "STATION CODE": "BBQ",
+        "STATION NAME": "BASIN BRIDGE"
+    },
+    {
+        "STATION CODE": "RPM",
+        "STATION NAME": "ROYAPURAM"
+    },
+    {
+        "STATION CODE": "MMCC",
+        "STATION NAME": "MOORE MARKET COMPLEX"
+    },
+    {
+        "STATION CODE": "MSB",
+        "STATION NAME": "CHENNAI BEACH"
+    },
+    {
+        "STATION CODE": "SSP",
+        "STATION NAME": "SANTOSHPUR"
+    },
+    {
+        "STATION CODE": "TLG",
+        "STATION NAME": "TOLLYGANJ"
+    },
+    {
+        "STATION CODE": "BGJT",
+        "STATION NAME": "BAGHAJATIN"
+    },
+    {
+        "STATION CODE": "BRJ",
+        "STATION NAME": "BRACE BRIDGE"
+    },
+    {
+        "STATION CODE": "DDC",
+        "STATION NAME": "DUM DUM CANT"
+    },
+    {
+        "STATION CODE": "BLN",
+        "STATION NAME": "BALLYGUNGE"
+    },
+    {
+        "STATION CODE": "DHK",
+        "STATION NAME": "DHAKURIA"
+    },
+    {
+        "STATION CODE": "EDG",
+        "STATION NAME": "EDEN GARDEN"
+    },
+    {
+        "STATION CODE": "BEQ",
+        "STATION NAME": "BELUR"
+    },
+    {
+        "STATION CODE": "TPKR",
+        "STATION NAME": "TIKIAPARA"
+    },
+    {
+        "STATION CODE": "LLH",
+        "STATION NAME": "LILUAH"
+    },
+    {
+        "STATION CODE": "BBT",
+        "STATION NAME": "BIRATI"
+    },
+    {
+        "STATION CODE": "MJT",
+        "STATION NAME": "MAJERHAT"
+    },
+    {
+        "STATION CODE": "KIRP",
+        "STATION NAME": "KHIDIRPUR"
+    },
+    {
+        "STATION CODE": "PPGT",
+        "STATION NAME": "PRINCEP GHAT"
+    },
+    {
+        "STATION CODE": "AGP",
+        "STATION NAME": "AGARPARA"
+    },
+    {
+        "STATION CODE": "SRC",
+        "STATION NAME": "SANTRAGACHI JUNCTION"
+    },
+    {
+        "STATION CODE": "VVH",
+        "STATION NAME": "VIDYAVIHAR"
+    },
+    {
+        "STATION CODE": "TKNG",
+        "STATION NAME": "TILAK NAGAR"
+    },
+    {
+        "STATION CODE": "SVE",
+        "STATION NAME": "SEWRI"
+    },
+    {
+        "STATION CODE": "SNRD",
+        "STATION NAME": "SANDHURST ROAD"
+    },
+    {
+        "STATION CODE": "RRD",
+        "STATION NAME": "REAY ROAD"
+    },
+    {
+        "STATION CODE": "MRU",
+        "STATION NAME": "MATUNGA ROAD"
+    },
+    {
+        "STATION CODE": "MTN",
+        "STATION NAME": "MATUNGA"
+    },
+    {
+        "STATION CODE": "MEL",
+        "STATION NAME": "MARINE LINES"
+    },
+    {
+        "STATION CODE": "MSD",
+        "STATION NAME": "BOMBAY MASJID"
+    },
+    {
+        "STATION CODE": "MX",
+        "STATION NAME": "MAHALAXMI"
+    },
+    {
+        "STATION CODE": "DKRD",
+        "STATION NAME": "DOCKYARD ROAD"
+    },
+    {
+        "STATION CODE": "CRD",
+        "STATION NAME": "CURREY ROAD"
+    },
+    {
+        "STATION CODE": "CTGN",
+        "STATION NAME": "COTTON GREEN"
+    },
+    {
+        "STATION CODE": "CHF",
+        "STATION NAME": "CHUNABHATTI"
+    },
+    {
+        "STATION CODE": "CHG",
+        "STATION NAME": "CHINCHPOKLI"
+    },
+    {
+        "STATION CODE": "BAP",
+        "STATION NAME": "CBD BELAPUR"
+    },
+    {
+        "STATION CODE": "VVB",
+        "STATION NAME": "VIVEKA VIHAR"
+    },
+    {
+        "STATION CODE": "TKJ",
+        "STATION NAME": "TILAK BRIDGE"
+    },
+    {
+        "STATION CODE": "SZM",
+        "STATION NAME": "SUBJI MANDI"
+    },
+    {
+        "STATION CODE": "CSB",
+        "STATION NAME": "SHIVAJI BRIDGE"
+    },
+    {
+        "STATION CODE": "OKA",
+        "STATION NAME": "OKHLA"
+    },
+    {
+        "STATION CODE": "MGP",
+        "STATION NAME": "MONGOLPURI"
+    },
+    {
+        "STATION CODE": "DSJ",
+        "STATION NAME": "DELHI SADARJUNG"
+    },
+    {
+        "STATION CODE": "DKZ",
+        "STATION NAME": "KISHANGANJ"
+    },
+    {
+        "STATION CODE": "BHD",
+        "STATION NAME": "BADLI"
+    },
+    {
+        "STATION CODE": "GTNR",
+        "STATION NAME": "GOMATI NAGAR"
+    },
+    {
+        "STATION CODE": "RANI",
+        "STATION NAME": "RANI"
+    },
+    {
+        "STATION CODE": "MUT",
+        "STATION NAME": "MEERUT CANTT."
+    },
+    {
+        "STATION CODE": "JTTN",
+        "STATION NAME": "JORHAT TOWN"
+    },
+    {
+        "STATION CODE": "JUD",
+        "STATION NAME": "JAGADHRI"
+    },
+    {
+        "STATION CODE": "GMO",
+        "STATION NAME": "GOMOH JN."
+    },
+    {
+        "STATION CODE": "COB",
+        "STATION NAME": "COOCHBEHAR"
+    },
+    {
+        "STATION CODE": "BNGN",
+        "STATION NAME": "BONGAIGAON"
+    },
+    {
+        "STATION CODE": "BRD",
+        "STATION NAME": "BHANDARA ROAD"
+    },
+    {
+        "STATION CODE": "UHL",
+        "STATION NAME": "UNA"
+    },
+    {
+        "STATION CODE": "KPLH",
+        "STATION NAME": "KOTTIPALI"
+    },
+    {
+        "STATION CODE": "ANSB",
+        "STATION NAME": "ANANDPUR SAHIB"
+    },
+    {
+        "STATION CODE": "AO",
+        "STATION NAME": "AONLA"
+    },
+    {
+        "STATION CODE": "BRK",
+        "STATION NAME": "BAHRAICH"
+    },
+    {
+        "STATION CODE": "BTC",
+        "STATION NAME": "BALAGHAT"
+    },
+    {
+        "STATION CODE": "JDB",
+        "STATION NAME": "JAGDALPUR"
+    },
+    {
+        "STATION CODE": "PNF",
+        "STATION NAME": "PANGAON"
+    },
+    {
+        "STATION CODE": "BJO",
+        "STATION NAME": "BIJNOR"
+    },
+    {
+        "STATION CODE": "BSC",
+        "STATION NAME": "BULANDSHAHER"
+    },
+    {
+        "STATION CODE": "CUR",
+        "STATION NAME": "CHURU"
+    },
+    {
+        "STATION CODE": "NAD",
+        "STATION NAME": "NAGDA"
+    },
+    {
+        "STATION CODE": "DHI",
+        "STATION NAME": "DHULE"
+    },
+    {
+        "STATION CODE": "FTS",
+        "STATION NAME": "FATHEPUR SIKRI"
+    },
+    {
+        "STATION CODE": "KTW",
+        "STATION NAME": "KOTDWARA"
+    },
+    {
+        "STATION CODE": "HRS",
+        "STATION NAME": "HATHRAS"
+    },
+    {
+        "STATION CODE": "JJN",
+        "STATION NAME": "JHUNJHUNU"
+    },
+    {
+        "STATION CODE": "KGRA",
+        "STATION NAME": "KANGRA"
+    },
+    {
+        "STATION CODE": "SRO",
+        "STATION NAME": "SIRATHU"
+    },
+    {
+        "STATION CODE": "JONA",
+        "STATION NAME": "JOHNA"
+    },
+    {
+        "STATION CODE": "LMP",
+        "STATION NAME": "LAKHIMPUR"
+    },
+    {
+        "STATION CODE": "LLJ",
+        "STATION NAME": "LALGANJ"
+    },
+    {
+        "STATION CODE": "MGZ",
+        "STATION NAME": "MAHARJGANJ"
+    },
+    {
+        "STATION CODE": "JDNX",
+        "STATION NAME": "JOGINDER NAGAR"
+    },
+    {
+        "STATION CODE": "MSTH",
+        "STATION NAME": "MIBRIK TIRATH"
+    },
+    {
+        "STATION CODE": "MLJ",
+        "STATION NAME": "MOHANLAL GANJ"
+    },
+    {
+        "STATION CODE": "DMV",
+        "STATION NAME": "DIMAPUR"
+    },
+    {
+        "STATION CODE": "NDB",
+        "STATION NAME": "NANDURBAR"
+    },
+    {
+        "STATION CODE": "NRT",
+        "STATION NAME": "NARASARAOPET"
+    },
+    {
+        "STATION CODE": "NWD",
+        "STATION NAME": "NAWADA"
+    },
+    {
+        "STATION CODE": "PTN",
+        "STATION NAME": "PATAN"
+    },
+    {
+        "STATION CODE": "PBR",
+        "STATION NAME": "PORBANDAR"
+    },
+    {
+        "STATION CODE": "RBGJ",
+        "STATION NAME": "ROBERTSHABJ"
+    },
+    {
+        "STATION CODE": "SRE",
+        "STATION NAME": "SAHARANPUR"
+    },
+    {
+        "STATION CODE": "SML",
+        "STATION NAME": "SHIMLA"
+    },
+    {
+        "STATION CODE": "SIKR",
+        "STATION NAME": "SIKAR"
+    },
+    {
+        "STATION CODE": "STP",
+        "STATION NAME": "SITAPUR"
+    },
+    {
+        "STATION CODE": "TZTB",
+        "STATION NAME": "TEZPUR"
+    },
+    {
+        "STATION CODE": "PQE",
+        "STATION NAME": "PAWAPURI"
+    },
+    {
+        "STATION CODE": "CAPE",
+        "STATION NAME": "KANYAKUMARI"
+    },
+    {
+        "STATION CODE": "TPTY",
+        "STATION NAME": "TIRUPATI"
+    },
+    {
+        "STATION CODE": "VSKP",
+        "STATION NAME": "VISAKHAPATNAM"
+    }
+]

@@ -1,0 +1,118 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f3f6fa;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #076593;
+    padding: 20px 40px;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li.active a,
+nav ul li a:hover {
+    background-color: #0a81bc;
+}
+
+/* Main Content */
+main {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+main h1 {
+    color: #076593;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #ddd;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #076593;
+    color: #fff;
+}
+
+.item-img {
+    max-width: 80px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.track-btn {
+    background-color: #076593;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.track-btn:hover {
+    background-color: #0a81bc;
+}
+
+.info {
+    font-size: 18px;
+    margin-top: 40px;
+    color: #555;
+}
+
+td:nth-child(3) {
+    font-weight: bold;
+    color: #2c3e50;
+}

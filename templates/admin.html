@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PeerPort Admin – User Management</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>User Management</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>User ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Gender</th>
+          <th>Phone</th>
+          <th>Verified</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for user in users %}
+        <tr>
+          <td>{{ loop.index }}</td>
+          <td>{{ user.user_id }}</td>
+          <td>{{ user.user_name }}</td>
+          <td>{{ user.user_email }}</td>
+          <td>{{ user.user_gender }}</td>
+          <td>{{ user.user_phone }}</td>
+          <!--<td>{{ '✔️' if user.user_verified == 1 else '❌' }}</td>-->
+          <td>{{user.user_verified}}</td>
+          <td>
+            <form method="POST" action="{{ url_for('update_verification') }}" style="display:inline;">
+              <input type="hidden" name="user_id" value="{{ user.user_id }}">
+              <input type="hidden" name="action" value="approve">
+              <button type="submit" class="approve-btn">Approve</button>
+            </form>
+            <form method="POST" action="{{ url_for('update_verification') }}" style="display:inline;">
+              <input type="hidden" name="user_id" value="{{ user.user_id }}">
+              <input type="hidden" name="action" value="decline">
+              <button type="submit" class="decline-btn">Decline</button>
+            </form>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

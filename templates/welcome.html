@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome - PeerPort</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/welcome.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo">PeerPort</div>
+        <nav>
+            <ul>
+                <li class="{% if request.path == '/welcome' %}active{% endif %}"><a href="{{ url_for('welcome') }}">Home</a></li>
+                <li class="{% if request.path == '/find_traveller' %}active{% endif %}"><a href="{{ url_for('find_traveller') }}">Find Traveller</a></li>
+                <li class="{% if request.path == '/find_customer' %}active{% endif %}"><a href="{{ url_for('find_customer') }}">Find Customer</a></li>
+                <li class="{% if request.path == '/my_deliveries' %}active{% endif %}"><a href="{{ url_for('my_deliveries') }}">My Deliveries</a></li>
+                <li class="{% if request.path == '/order_history' %}active{% endif %}"><a href="{{ url_for('order_history') }}">Order History</a></li>
+                <li class="{% if request.path == '/payments' %}active{% endif %}"><a href="{{ url_for('payments') }}">Payments</a></li>
+                <li><a href="{{ url_for('logout') }}">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Welcome to PeerPort!</h1>
+        <p>Connect, Deliver, and Earn – Your trusted item travel partner.</p>
+    </main>
+    <section class="pnr-form">
+        <h2>Submit Your PNR</h2>
+        {% if msg %}
+            <p class="info">{{ msg }}</p>
+        {% endif %}
+        <form action="{{ url_for('submit_pnr') }}" method="POST" autocomplete="off">
+            <input type="text" name="pnr" placeholder="Enter 10-digit PNR number" required maxlength="10" minlength="10" />
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</body>
+</html>

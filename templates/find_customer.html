@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Find Customers - PeerPort</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/find_customer.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo">PeerPort</div>
+        <nav>
+            <ul>
+                <li class="{% if request.path == '/welcome' %}active{% endif %}"><a href="{{ url_for('welcome') }}">Home</a></li>
+                <li class="{% if request.path == '/find_traveller' %}active{% endif %}"><a href="{{ url_for('find_traveller') }}">Find Traveller</a></li>
+                <li class="{% if request.path == '/find_customer' %}active{% endif %}"><a href="{{ url_for('find_customer') }}">Find Customer</a></li>
+                <li class="{% if request.path == '/my_deliveries' %}active{% endif %}"><a href="{{ url_for('my_deliveries') }}">My Deliveries</a></li>
+                <li class="{% if request.path == '/order_history' %}active{% endif %}"><a href="{{ url_for('order_history') }}">Order History</a></li>
+                <li class="{% if request.path == '/payments' %}active{% endif %}"><a href="{{ url_for('payments') }}">Payments</a></li>
+                <li><a href="{{ url_for('logout') }}">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Pending Delivery Requests</h1>
+        {% if msg %}
+            <p class="info">{{ msg }}</p>
+        {% endif %}
+        {% if requests %}
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date of Journey</th>
+                        <th>From</th>
+                        <th>To</th>
+                        <th>Delivery Cost</th>
+                        <th>Item</th>
+                        <th>Image</th>
+                        <th>Sender Name</th>
+                        <th>Sender Phone</th>
+                        <th>Receiver Name</th>
+                        <th>Receiver Phone</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in requests %}
+                    <tr>
+                        <td>{{ r.user_date_travel }}</td>
+                        <td>{{ r.user_from }}</td>
+                        <td>{{ r.user_to }}</td>
+                        <td>₹{{ r.delivery_cost }}</td>
+                        <td>{{ r.item_name }}</td>
+                        <td>
+                            {% if r.item_image %}
+                                <img src="{{ r.item_image }}" alt="Item" class="item-image">
+                            {% else %}
+                                No Image
+                            {% endif %}
+                        </td>
+                        <td>{{ r.sender_name }}</td>
+                        <td>{{ r.sender_phone }}</td>
+                        <td>{{ r.receiver_name }}</td>
+                        <td>{{ r.receiver_phone }}</td>
+                        <td>
+                            <form method="POST" action="{{ url_for('find_customer') }}">
+                                <input type="hidden" name="delivery_id" value="{{ r.delivery_id }}">
+                                <button type="submit" class="accept-btn">Accept</button>
+                            </form>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+            <p class="info">No pending requests available right now.</p>
+        {% endif %}
+    </main>
+</body>
+</html>
